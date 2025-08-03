@@ -32,7 +32,9 @@ A comprehensive machine learning web application for SMS spam detection built wi
 - Python 3.7+
 - See `requirements.txt` for full dependency list
 
-## 🛠️ Installation
+## 🛠️ Installation & Deployment
+
+### Local Development
 
 1. **Clone the repository**:
    ```bash
@@ -51,6 +53,14 @@ A comprehensive machine learning web application for SMS spam detection built wi
    ```
 
 4. **Open your browser** to `http://localhost:8501`
+
+### Deploy to Streamlit Cloud
+
+1. **Push your code to GitHub** (if not already done)
+2. **Visit** [share.streamlit.io](https://share.streamlit.io)
+3. **Connect your GitHub account** and select this repository
+4. **Set the main file path** to `app.py`
+5. **Deploy!** Streamlit Cloud will automatically handle dependencies
 
 ## 📊 Dataset
 

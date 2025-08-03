@@ -132,3 +132,6 @@ nltk_data/
 *.pkl
 *.joblib
 *.model
+
+# But keep packages.txt for Streamlit Cloud
+!packages.txt
